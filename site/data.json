@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T01:53:36+09:00",
+  "updated_at": "2026-11-29T08:41:30+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -18,11 +18,37 @@
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
+      "id": "qb-e5d446cf794c26e3",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "냉동고",
+      "date": "2026-11-29",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
       "id": "salbopick-b74b584b56a28ad5",
       "app": "shinhanbank",
       "app_name": "신한 SOL뱅크",
       "question_hint": "2026 KBO 리그 시상식에서 4년 연속 좌익수 수비상을 받은 외국인 선수는 누구일까요?",
       "answer": "기예르모 에레디아",
+      "date": "2026-11-29",
+      "time": "01:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-29",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-1fb03646eb78676c",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "신용카드 결제계좌를 신한은행으로 바꾸면 신한은행 금융수수료를 3개월간 면제받을 수 있다?",
+      "answer": "O",
       "date": "2026-11-29",
       "time": "01:00",
       "source": "살보픽 투데이",
