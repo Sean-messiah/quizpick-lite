@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:41:30+09:00",
+  "updated_at": "2026-11-29T16:28:41+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-775864bf8c76ad61",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "두부과자 5봉 OOOO원 특가 오븐에 구워 더욱 바삭한 식감! 계속 손이 가는 담백한 맛! 국산콩 두부함량 25% …",
+      "answer": "8900",
+      "date": "2026-11-29",
+      "time": "16:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-29",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-cb0cad8cbf8a5eee",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "들녘",
+      "date": "2026-11-29",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-af97938ad2004498",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "저당두유 <블프특가 + 10% 중복쿠폰> 오.늘.끝.나.요 브랜드전 쿠폰 제공, 1팩당 482원 구매OK 무료배송 …",
+      "answer": "원액두유",
+      "date": "2026-11-29",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-29",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-c964bd408987b823",
       "app": "kbstar",
@@ -54,6 +93,19 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-11-29",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-7c0cc0a0ef1b288c",
+      "app": "toss",
+      "app_name": "토스",
+      "question_hint": "토스이번주도고생한나를위한오늘의특별배달메뉴는11월29일두근두근1등일등찍기",
+      "answer": "1등 BBQ 할인받기 2등 BHC 할인받기",
+      "date": "2026-11-29",
+      "time": null,
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/toss/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
