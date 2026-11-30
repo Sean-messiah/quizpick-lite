@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:34:56+09:00",
+  "updated_at": "2026-11-30T20:36:30+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "qb-4157bd6cb25627fb",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (저녁 8시)",
+      "answer": "콘배럴",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-e5e3cd67e915b938",
       "app": "cashdoc",
@@ -31,6 +44,32 @@
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
+      "id": "salbopick-56764900e8d7ed46",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "키움증권 중개형 ISA 계좌 개설 이벤트에서 20·30 고객은 올리브영상품권 0000원을 받을 수 있습니다. 000…",
+      "answer": "5000",
+      "date": "2026-11-30",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-30",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-134a89a2ace76451",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "키움증권에서는 중개형ISA를 첫 계좌개설하면 현금 00000원을 드립니다. 00000에 들어갈 숫자는?",
+      "answer": "15000",
+      "date": "2026-11-30",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-30",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
       "id": "salbopick-045118f2ffb8884d",
       "app": "cashdoc",
       "app_name": "캐시닥",
@@ -38,6 +77,19 @@
       "answer": "21",
       "date": "2026-11-30",
       "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-11-30",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-2f325e483342b83b",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "깨끗한나라 천연펄프100% 3겹 화장지 30롤 3시간만 특가 깨끗한나라 순수 프리미엄 더클래스 30m OO롤 x 1…",
+      "answer": "30",
+      "date": "2026-11-30",
+      "time": "16:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-11-30",
       "source_status": "마감 표시",
@@ -80,6 +132,19 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-11-30",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-a7fd4ec6837a2495",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "클리너헤드",
+      "date": "2026-11-30",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
@@ -218,6 +283,32 @@
       "app_name": "토스",
       "question_hint": "11월30일 토스 행운퀴즈 정답 교육분야 청년정책 ㅊㄴ의 오늘이 더 빛날수 있도록 해요",
       "answer": "청년",
+      "date": "2026-11-30",
+      "time": null,
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/toss/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-44b1f15aef0b899b",
+      "app": "toss",
+      "app_name": "토스",
+      "question_hint": "11월30일 토스 행운퀴즈 정답 미세먼지 계절관리제 ㅎㄴ ㄱㅇ 조명과 전원을 꼭 꺼주세요",
+      "answer": "하늘 / 겨울",
+      "date": "2026-11-30",
+      "time": null,
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/toss/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-212b42a3387a8084",
+      "app": "toss",
+      "app_name": "토스",
+      "question_hint": "토스신한은행X신한투자증권주식1주가생긴다면11월30일두근두근일등1등찍기",
+      "answer": "일등 일단 보유하기 2등 주가 흐름 살펴보기",
       "date": "2026-11-30",
       "time": null,
       "source": "퀴즈벨 공개 자료",
