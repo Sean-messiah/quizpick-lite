@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:27:01+09:00",
+  "updated_at": "2026-12-05T18:46:30+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-9c44ea6fc123ae27",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "'KB Pay 선물은 PICK! 행운은 시크릿!' 이벤트에서 추첨을 통해 받을 수 있는 시크릿 모바일 금액권은 얼마…",
+      "answer": "100만원",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-05",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-280c32f3ec570827",
       "app": "kbstar",
@@ -53,6 +66,19 @@
       "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-05",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-9b51fc17a4533fe0",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "스케쳐스 운동화 특가전은 스케쳐스 BEST 운동화 9종 에대하여 파격 특가 + 무료배송 + 구매고객 전원 신세계 상…",
+      "answer": "5000",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-04",
       "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
