@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:15:20+09:00",
+  "updated_at": "2026-12-06T18:27:41+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-c8552911dd889d04",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "경북 영천 봉동 생강으로 만든 진하고 걸쭉한 홍주부 봉동 생강진액 500ml 1병 OOOO원 환절기 특가 단하루만!…",
+      "answer": "8900",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-06",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-04875b91b6a99ae4",
       "app": "cashwalk",
@@ -36,6 +49,19 @@
       "app_name": "KB스타뱅킹",
       "question_hint": "연금저축과 IRP 두 계좌를 합쳐 연간 납입액 최대 O백만원까지 세액공제를 받을 수 있다.",
       "answer": "9",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-06",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-41c8adcd0e9d1aee",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "겨울철에도 주의해야 하는 노로바이러스의 주요 감염 경로에 해당하지 않는 것은 무엇일까요?",
+      "answer": "해충에 의한 감염",
       "date": "2026-12-06",
       "time": "10:00",
       "source": "살보픽 투데이",
