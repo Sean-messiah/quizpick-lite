@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T12:30:33+09:00",
+  "updated_at": "2026-12-07T19:30:59+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-d6d447701eb7caf0",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "마블워크에는 다양한 경품에 응모할 수 있는 특별한 재화, OOOO이 있어요. OOOO을 모아 응모하면 매일 밤 9시…",
+      "answer": "골든티켓",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-a404bd019dd91f02",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "야채",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-64b0aee96dbd79ee",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "구미",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-41a378b96810360f",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "압축",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-2314559784750151",
       "app": "cashwalk",
@@ -28,6 +80,19 @@
       "source": "퀴즈벨 공개 자료",
       "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
       "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-eca04641c226e203",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "다음 중 「바로할인」 혜택 브랜드가 아닌 곳은 어디일까요?",
+      "answer": "다이소",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
