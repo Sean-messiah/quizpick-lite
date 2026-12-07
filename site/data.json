@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T06:53:11+09:00",
+  "updated_at": "2026-12-07T12:30:33+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-2314559784750151",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "KB라이프의 시니어 플랫폼 「KB골든라이프ON」에는 건강한 시니어 라이프를 위한 다양한 서비스가 있습니다. 그중 치…",
+      "answer": "건강관리",
+      "date": "2026-12-07",
+      "time": "12:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-dd992fabdfaa1f9b",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "품절",
+      "date": "2026-12-07",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-d8a6d190b77d6992",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "압축",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-6e1b393a1b615cfe",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "야채",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-4b94d56179e6a0b0",
       "app": "kbstar",
@@ -15,6 +67,45 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-296394535719d622",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "야채 싫어하는 아이도, 외식 잦은 가족도 하루 천원이면 맛있게 야채 챙겨요! 온 가족 <소휘 샐러드 구미> 혜택 중…",
+      "answer": "구미",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-c4376e3556a9461b",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "카페에서 텀블러를 사용하고, 종이영수증 대신 전자영수증을 받고, 자동차 주행거리를 줄이는 작은 습관이 포인트로 돌아…",
+      "answer": "탄소중립",
+      "date": "2026-12-07",
+      "time": "09:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-07",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-98a208fc810e937c",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "무지개",
+      "date": "2026-12-07",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
