@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:28:05+09:00",
+  "updated_at": "2026-12-09T13:47:45+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-75b1ba36fb62da0f",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "르까프 웜핏 방한 패딩부츠의 굽높이는 00 mm 입니다. 00에 들어갈 숫자는 무엇일까요?",
+      "answer": "30",
+      "date": "2026-12-09",
+      "time": "12:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-09",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-9ce60e1c0cb1f046",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "대량생산",
+      "date": "2026-12-09",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-ad1e3e78ab64feaf",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "KB Pay에서 부동산 시세를 조회할 수 있는 KB부동산 서비스 메뉴는 무엇일까요?",
+      "answer": "시세 간편조회",
+      "date": "2026-12-09",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-09",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-12edfae3327e8839",
       "app": "kbstar",
@@ -15,6 +54,19 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-09",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-7ebf9678a1fad801",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "리바운드",
+      "date": "2026-12-09",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
