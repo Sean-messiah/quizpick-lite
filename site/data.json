@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:00:00+09:00",
+  "updated_at": "2026-12-10T19:25:06+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "qb-ada12c67d9fdc5ab",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "여윳돈",
+      "date": "2026-12-10",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-824fee3a145c21f6",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "리비힐 엑소좀 마스크팩은 편안한 홈케어로 진정과 ㅇㅇ을 함께 원하시는 분에게 추천합니다. ㅇㅇ은 무엇일까요? (초성…",
+      "answer": "영양",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-10",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-6385bebfd63fe9cb",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "리비힐 엑소좀 마스크팩은 ㅇㅇㅇ 13.4% 자랑하는 고기능성 프리미엄 원단을 사용합니다. ㅇㅇㅇ은 무엇일까요? (초…",
+      "answer": "흡수율",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-10",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-53181c653ed5acf5",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "리비힐 엑소좀 마스크팩은 인체지방조직유래줄기세포배양액에 2가지 ㅇㅇㅇ을 추가했습니다. ㅇㅇㅇ은 무엇일까요? (초성 …",
+      "answer": "엑소좀",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-10",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-f3f85aa30cb02fd8",
       "app": "kbstar",
@@ -15,6 +67,45 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-10",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-adceaec8a9035bf5",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "한국형 컨슈머리포트 'OOOO' OOOO은 공정하고 정확한 시험 및 조사를 통해 다양한 제품의 가격과 품질을 한눈에…",
+      "answer": "비교공감",
+      "date": "2026-12-10",
+      "time": "09:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-10",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-97894209a0abf144",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "신년사",
+      "date": "2026-12-10",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-1b962e06ea5ee551",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "신년사",
+      "date": "2026-12-10",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
