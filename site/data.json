@@ -1,15 +1,41 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T08:31:36+09:00",
+  "updated_at": "2026-12-12T23:48:54+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "qb-fecb2ddee08e2edf",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "순금",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-de3b1ede64d8f943",
       "app": "kbstar",
       "app_name": "KB스타뱅킹",
       "question_hint": "KB모바일OOO는 별도 앱 설치없이 모바일웹에서 금융상품 가입과 은행 업무를 처리할 수 있는 서비스이다",
       "answer": "브랜치",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-12",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-b40a8066c96da28f",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "‘산타의 4주 선물 배달! 매주 열리는 선물보따리’ 이벤트에서 1주차에 추첨을 통해 받을 수 있는 경품은 무엇일까요…",
+      "answer": "올리브영 3만원권",
       "date": "2026-12-12",
       "time": "10:00",
       "source": "살보픽 투데이",
