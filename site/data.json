@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T04:01:01+09:00",
+  "updated_at": "2026-12-18T08:38:32+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -12,6 +12,32 @@
       "answer": "O",
       "date": "2026-12-18",
       "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-18",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-17b69b35ecd740fd",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "육개월",
+      "date": "2026-12-18",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-8f7c1d001e30e1ea",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "앱테크 쇼핑 혜택으로 네이버스토어를 이용하면 기존 혜택은 물론 추가 혜택도 받을 수 있어요. 이 추가 혜택은 무엇일…",
+      "answer": "결제금액의 1% 포인트 적립",
+      "date": "2026-12-18",
+      "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-18",
       "source_status": "마감 표시",
