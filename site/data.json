@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:45:20+09:00",
+  "updated_at": "2026-12-17T22:07:09+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-55b19f5fa6555359",
+      "app": "okquiz",
+      "app_name": "오퀴즈",
+      "question_hint": "행복얼라이언스가 올겨울 아이들에게 따뜻한 선물을 전합니다! 지금 캠페인에 참여하시면 결식우려아동들을 위한 생활용품,…",
+      "answer": "행복상자",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-17",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-15ac7122304183ff",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "아이엠 당근주스는 물 한 방울 섞지 않고 생당근을 그대로 ○○하여 만든 100% 당근주스입니다.(힌트: ㅊㅈ)",
+      "answer": "착즙",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-17",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-1ef0c36512af4f9d",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "동국제약 브랜드데이 라이브 이벤트 라이브 중 전 구매고객 토닝에센스 트리트먼트30ml 증정 라이브 중 구매인증 10…",
+      "answer": "테카솔",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-17",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-e465e675a06b74d5",
       "app": "cashwalk",
