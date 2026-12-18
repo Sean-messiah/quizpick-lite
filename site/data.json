@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:24:16+09:00",
+  "updated_at": "2026-12-18T21:46:50+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-ddea07c8e7abda31",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "단 3시간 동안 진행되는 \"캐시딜\" 타임특가에서 에스트라 아토베리어 365 크림 80ml+10ml가 역대급 할인으로…",
+      "answer": "22900",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-18",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-70bdc82a90a94405",
+      "app": "okquiz",
+      "app_name": "오퀴즈",
+      "question_hint": "끼니만큼 일상도 든든해야 하니까! 행복얼라이언스가 결식우려아동들의 하루하루를 응원합니다. 지금 캠페인에 참여하시면 …",
+      "answer": "행복상자",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-18",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "qb-3c5669f63d89121f",
       "app": "kakaobank",
