@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:13:47+09:00",
+  "updated_at": "2026-12-19T21:09:25+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-40b7ee42cad4387f",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "프리미엄급)깨끗한나라 순수 프리미엄 슈퍼롱 화장지 OOm 30롤 최저가보장 특가! 2팩 구매시 GS25 2천원권 기…",
+      "answer": "40",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-19",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "qb-d3bee329701658af",
       "app": "kakaobank",
