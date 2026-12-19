@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:06:03+09:00",
+  "updated_at": "2026-12-20T06:19:05+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -12,6 +12,19 @@
       "answer": "홈택스",
       "date": "2026-12-20",
       "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-20",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-748f521320bc5e45",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "닭다리는 양보해도 할인은 못 참아! Tops 쿠폰에서 최대 5천원 할인 받을 수 있는 치킨 브랜드는 어디일까요?",
+      "answer": "bhc",
+      "date": "2026-12-20",
+      "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-20",
       "source_status": "마감 표시",
