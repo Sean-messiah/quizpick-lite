@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:11:55+09:00",
+  "updated_at": "2026-12-20T23:33:20+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -36,6 +36,19 @@
       "app_name": "캐시워크",
       "question_hint": "12월 20일 단 하루! 피죤 네이버 브랜드데이 앵콜 특가! 대용량 오리지널 피죤 섬유유연제 3.1L 4개 구성 상…",
       "answer": "3000",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-20",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-db9ef7c0655eb206",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "'연말연초 보너스 도착!' 이벤트에서 당첨될 수 있는 KB Pay 머니쿠폰의 최대 금액은 얼마일까요?",
+      "answer": "100만원",
       "date": "2026-12-20",
       "time": "10:00",
       "source": "살보픽 투데이",
