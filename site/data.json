@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:24:21+09:00",
+  "updated_at": "2026-12-22T08:01:32+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-49be3767e0c30847",
+      "app": "kbstar",
+      "app_name": "KB스타뱅킹",
+      "question_hint": "동지는 일년 중 밤이 가장 길고 낮이 가장 짧은 달이다",
+      "answer": "O",
+      "date": "2026-12-22",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-22",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-6ebd0175ddf38fd6",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "연회비",
+      "date": "2026-12-22",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-165db83518589a74",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "프리미엄 스팀다리미 로라스타와 함께하는 특별 공구 LIVE! 방송 중 구매 인증 시 3만 H.Point 추첨 적립 …",
+      "answer": "이제이쿡",
+      "date": "2026-12-22",
+      "time": "01:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-22",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-05c02d124bce2b6b",
+      "app": "shinhanbank",
+      "app_name": "신한 SOL뱅크",
+      "question_hint": "2027 시즌을 앞두고 미국 본토에서 1차 스프링캠프를 진행할 예정인 KBO 구단은 두 곳입니다. LG 트윈스 외 …",
+      "answer": "SSG",
+      "date": "2026-12-22",
+      "time": "01:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-22",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-e17534afcd9c97ae",
       "app": "cashdoc",
