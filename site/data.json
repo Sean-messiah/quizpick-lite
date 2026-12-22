@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:56:15+09:00",
+  "updated_at": "2026-12-23T00:53:38+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -1133,110 +1133,6 @@
       "source": "퀴즈벨 공개 자료",
       "source_url": "https://quizbells.com/quiz/toss/weekly/answer",
       "source_status": "진행 여부 미확인",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-c75239be4881c9fb",
-      "app": "cashwalk",
-      "app_name": "캐시워크",
-      "question_hint": "1롤당 415원! 깨끗한나라 역대급할인 3겹 화장지 60롤 3시간만 특가 더 클린앤소프트 3겹화장지 30m 30롤x…",
-      "answer": "60",
-      "date": "2026-12-16",
-      "time": "21:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "qb-04c9656862eb8231",
-      "app": "kakaobank",
-      "app_name": "카카오뱅크",
-      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
-      "answer": "정박",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "source": "퀴즈벨 공개 자료",
-      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
-      "source_status": "진행 여부 미확인",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-378eb6c0654f8d35",
-      "app": "cashwalk",
-      "app_name": "캐시워크",
-      "question_hint": "캐치테이블이 5년간 쌓아온 예약·웨이팅 데이터로 주간 핫플 랭킹으로, 모임 예약시 지원금 50만원을 받을 수 있는 …",
-      "answer": "캐치트렌드",
-      "date": "2026-12-16",
-      "time": "11:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-a801c252ed24051b",
-      "app": "kbstar",
-      "app_name": "KB스타뱅킹",
-      "question_hint": "인천국제공항 외화 ATM에서 수령할 수 있는 통화가 아닌 것은 무엇일까요?",
-      "answer": "PHP",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-3d546e5a8913f2c4",
-      "app": "kbpay",
-      "app_name": "KB Pay",
-      "question_hint": "전국 곳곳에서 열리는 크리스마스 축제! ‘KB의 생각’에서 소개하지 않은 축제 지역은 어디일까요?",
-      "answer": "여수",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "qb-eb6ba8661baa974d",
-      "app": "kakaobank",
-      "app_name": "카카오뱅크",
-      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
-      "answer": "액면가",
-      "date": "2026-12-16",
-      "time": "08:00",
-      "source": "퀴즈벨 공개 자료",
-      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
-      "source_status": "진행 여부 미확인",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-97e68eb3b894bd41",
-      "app": "shinhanbank",
-      "app_name": "신한 SOL뱅크",
-      "question_hint": "다음 중 KBO 골든글러브를 통산 10회 수상해 역대 최다 수상 공동 1위에 올라 있는 선수는?",
-      "answer": "이승엽",
-      "date": "2026-12-16",
-      "time": "01:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
-      "confidence_label": "외부 게시 정보 · 미검증"
-    },
-    {
-      "id": "salbopick-5b07e1287d29d30c",
-      "app": "shinhanpay",
-      "app_name": "신한 SOL페이",
-      "question_hint": "메가MGC커피에서 신한 슈퍼SOL/SOL페이로 결제 시, 포인트 적립을 받으려면 최소 얼마 이상 결제해야 할까요?",
-      "answer": "1,000원",
-      "date": "2026-12-16",
-      "time": "01:00",
-      "source": "살보픽 투데이",
-      "source_url": "https://salbopick.com/today/quiz/date/2026-12-16",
-      "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     }
   ]
