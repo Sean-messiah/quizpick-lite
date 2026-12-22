@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:53:38+09:00",
+  "updated_at": "2026-12-23T06:28:44+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-d907b8e81a6f3f50",
+      "app": "kbstar",
+      "app_name": "KB스타뱅킹",
+      "question_hint": "안정적인 자산으로 노후를 준비하는 60세 이상을 OO시니어라고 한다.",
+      "answer": "2번 웰스",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-c9da9d27500a9945",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "이번달 디스커버 소탐생활의 주제이자, 각자의 시간을 존중하면서도 함께하는 즐거움을 느끼는 소셜 트렌드는?",
+      "answer": "사일런트 소셜링",
+      "date": "2026-12-23",
+      "time": "01:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-89bf81050f595325",
+      "app": "shinhanbank",
+      "app_name": "신한 SOL뱅크",
+      "question_hint": "2027 KBO 정규시즌 일정이 확정되었습니다. 다음 중 개막전을 원정 경기로 치르는 구단은 어디일까요?",
+      "answer": "키움 히어로즈",
+      "date": "2026-12-23",
+      "time": "01:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-ca77dc279039171b",
       "app": "cashwalk",
