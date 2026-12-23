@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T06:28:44+09:00",
+  "updated_at": "2026-12-23T11:21:39+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-27d7c0585876c1c8",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "오도독 크런치파? 부드러운 스무스파? 토스트에 쓱 펴 바르고, 사과 한 조각에도 콕 찍어 먹는 저당 땅콩버터! 이번…",
+      "answer": "영양까지",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-dac43be33a2c316d",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "아직 늦지 않았어요! 10만원 기부로 세액공제에 답례품 혜택까지 챙길 수 있는 '고향OO기부'! 빈칸에 들어갈 단어…",
+      "answer": "사랑",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-d907b8e81a6f3f50",
       "app": "kbstar",
@@ -15,6 +41,19 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-2246cea31afd2034",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "세관",
+      "date": "2026-12-23",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
