@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:22:36+09:00",
+  "updated_at": "2026-12-24T16:51:24+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -10,6 +10,19 @@
       "app_name": "KB스타뱅킹",
       "question_hint": "집을 선택할 때 익숙한 동네부터 알아보는 것 처럼, 자신에게 익숙한 대상이나 환경을 선호하는 심리를 OO성 편향이라…",
       "answer": "친숙",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-24",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-540e8410c0a22370",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "일상 15개 영역의 할인 혜택을 담은 KB PRIME 체크카드! 출시 기념 이벤트의 '혜택 3' 경품이 아닌 것은?",
+      "answer": "포인트리",
       "date": "2026-12-24",
       "time": "10:00",
       "source": "살보픽 투데이",
@@ -53,6 +66,19 @@
       "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-24",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-97ef8dce83add616",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "메리 크리스마스 종근당건강 \"락토핏 코어 3통\" 을 크리스마스를 맞아 \"헬씨칸바이탈\" 본품 증정 구성으로 초특가 0…",
+      "answer": "36900",
+      "date": "2026-12-23",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-23",
       "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
@@ -270,6 +296,19 @@
       "app_name": "캐시워크",
       "question_hint": "단 3시간! \"캐시딜\" 에서 모나리자 3겹 녹스 데코 화장지 30m x 30롤 x 1+1+1팩 (총00롤) 상품이 …",
       "answer": "90",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-22",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-9ffe8c7e430d0180",
+      "app": "okquiz",
+      "app_name": "오퀴즈",
+      "question_hint": "기업과 지방정부, 시민이 함께 결식우려아동을 돕는 사회공헌 네트워크! 올겨울에는 시민이 참여한 만큼 아이들에게 행복…",
+      "answer": "행복얼라이언스",
       "date": "2026-12-22",
       "time": "21:00",
       "source": "살보픽 투데이",
