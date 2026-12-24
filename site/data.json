@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T02:16:42+09:00",
+  "updated_at": "2026-12-25T07:55:58+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -12,6 +12,19 @@
       "answer": "전나무",
       "date": "2026-12-25",
       "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-cbe0e91b62b7dff6",
+      "app": "shinhanpay",
+      "app_name": "신한 SOL페이",
+      "question_hint": "신한카드 빅데이터연구소의 '빵집 트렌드 분석'에서 '원정형 빵집'과 비교한 빵집의 유형은?",
+      "answer": "단골형 빵집",
+      "date": "2026-12-25",
+      "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
       "source_status": "마감 표시",
