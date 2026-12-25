@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T17:04:56+09:00",
+  "updated_at": "2026-12-25T22:48:23+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-b1bf88cb19940090",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "AGE20S에센스 커버 팩트 로얄골드 홀리데이에디션 본품1개+리필2개(14g) 33,900원+(밀착퍼프5매입+클렌징…",
+      "answer": "75",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "qb-311993078bdb7225",
       "app": "kakaobank",
@@ -36,6 +49,19 @@
       "app_name": "KB스타뱅킹",
       "question_hint": "메리 크리스마스! 크리스마스 트리 장식에 자주 사용되는 식물은 무엇일까요?",
       "answer": "전나무",
+      "date": "2026-12-25",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-431b7c5a69d6a8fe",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "'KB Pay 첫만남 기념' 이벤트에서 최초 신규가입 고객에게 제공하는 혜택은 무엇일까요?",
+      "answer": "메가MGC커피(HOT) 아메리카노",
       "date": "2026-12-25",
       "time": "10:00",
       "source": "살보픽 투데이",
