@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T07:55:58+09:00",
+  "updated_at": "2026-12-25T15:00:23+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "qb-311993078bdb7225",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (점심 12시)",
+      "answer": "복리",
+      "date": "2026-12-25",
+      "time": "12:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-00d52273cadda5d6",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "1.15kg 대용량 알룰로스가 병당 9,428원? 커피에도, 요리에도 설탕 대신 달콤함을 더해보세요. 자주 쓰는 알…",
+      "answer": "건강한당",
+      "date": "2026-12-25",
+      "time": "11:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-46597f63db9b1014",
       "app": "kbstar",
@@ -15,6 +41,19 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-cbbf4d096d56d292",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "성운",
+      "date": "2026-12-25",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
