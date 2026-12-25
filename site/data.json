@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:00:23+09:00",
+  "updated_at": "2026-12-25T17:04:56+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -79,6 +79,45 @@
       "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-25",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-f1279caf29078bd1",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "푸드루트 항산화 면역 비타민C는 유럽산 비타민C 원료뿐만 아니라 정상적인 면역기능에 필요한 'OO'까지 함유하고 있…",
+      "answer": "아연",
+      "date": "2026-12-24",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-24",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-70c1123c34847453",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "동국제약 초톡딜 무료배송 & 구매금액별 사은품 증정 라이브 이벤트 라이브 중 전 구매고객 마데카선쉴드패드4매 1개 …",
+      "answer": "아크큐",
+      "date": "2026-12-24",
+      "time": "20:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-24",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-8c3d2d260040101b",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "키움증권 연금저축 첫 거래하면 OOOOOO 또는 ETF 추첨 지급해드려요! 빈칸에 들어갈 말은? (초성힌트: SKㅎ…",
+      "answer": "SK하이닉스",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-24",
       "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
