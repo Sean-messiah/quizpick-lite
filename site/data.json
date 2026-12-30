@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:13:27+09:00",
+  "updated_at": "2026-12-30T11:41:57+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-ffd6bdeac1c73e11",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "KB Pay 쇼핑에서 준비한 2026년 연말결산 기획전 이름은 무엇일까요?",
+      "answer": "굿바이 2026",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-30",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-2534190668260461",
       "app": "kbstar",
@@ -15,6 +28,32 @@
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2026-12-30",
       "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-be9e6c8bad616ed1",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "공기청정기 정품 필터를 대체할 수 있는 합리적이고 가성비 좋은 선택! 필터모아의 공기청정기 OO필터!빈칸에 들어갈 …",
+      "answer": "호환",
+      "date": "2026-12-30",
+      "time": "09:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-30",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "qb-bab0b1be1654872e",
+      "app": "kakaobank",
+      "app_name": "카카오뱅크",
+      "question_hint": "AI 이모지 퀴즈 (아침 8시)",
+      "answer": "급커브",
+      "date": "2026-12-30",
+      "time": "08:00",
+      "source": "퀴즈벨 공개 자료",
+      "source_url": "https://quizbells.com/quiz/kakaobank/weekly/answer",
+      "source_status": "진행 여부 미확인",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
