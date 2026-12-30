@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T11:41:57+09:00",
+  "updated_at": "2026-12-30T17:38:08+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
@@ -88,6 +88,19 @@
       "app_name": "오퀴즈",
       "question_hint": "12/29 오후 9시 지그재그에서 진행하는 어바웃톤 BEST 제품 라이브! ㅅㅋ 레이어 핏 파운데이션 & 블러셔 L…",
       "answer": "스킨",
+      "date": "2026-12-29",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-29",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-5ec8e220f6330888",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "단 3시간 동안 진행되는 \"캐시딜\" 타임특가에서 고함량 마그네슘 6개월분이 역대급 할인으로 00,0OO원+무료배송에…",
+      "answer": "13500",
       "date": "2026-12-29",
       "time": "21:00",
       "source": "살보픽 투데이",
