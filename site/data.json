@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T10:03:04+09:00",
+  "updated_at": "2026-12-31T17:34:52+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-6d211068d39db373",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "대한민국 1등 유산균, 종근당건강의 장과 혈당을 동시 케어할 수 있는 '락토핏 당케어 100포 3통을 '락토핏 코어…",
+      "answer": "60900",
+      "date": "2026-12-31",
+      "time": "16:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-31",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-5c8c2853684b4cf9",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "\"캐시딜\" 순수식품 브랜드전에서 [100포 대용량 흑도라지배생강청]이 OOOOO원(쿠폰할인가)+무료배송에 진행됩니다…",
+      "answer": "17910",
+      "date": "2026-12-31",
+      "time": "14:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-31",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "salbopick-8fe87ce98679a543",
       "app": "kbstar",
       "app_name": "KB스타뱅킹",
       "question_hint": "한 해를 보내고 새해를 맞이한다는 의미의 사자성어는 무엇일까요?",
       "answer": "1번 송구영신",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-31",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-19cf261293351852",
+      "app": "kbpay",
+      "app_name": "KB Pay",
+      "question_hint": "새해 휴가 계획, 미리 세워 볼까요? 2027년 주 5일 근무 기준, 연차 없이 3일 이상 쉬는 연휴는 몇 번일까요…",
+      "answer": "10번",
       "date": "2026-12-31",
       "time": "10:00",
       "source": "살보픽 투데이",
@@ -67,6 +106,19 @@
       "source": "퀴즈벨 공개 자료",
       "source_url": "https://quizbells.com/quiz/toss/weekly/answer",
       "source_status": "진행 여부 미확인",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-cd5275c5a137e4d9",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "고소하고 깔끔한 맛으로 온 가족이 부담 없이 즐기기 좋은 ‘컷슬린데일리 보리한잔’은 누적 ㅇㅇ만병 판매 기념 선착순…",
+      "answer": "17",
+      "date": "2026-12-30",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-30",
+      "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
     {
