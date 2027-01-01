@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:56:07+09:00",
+  "updated_at": "2027-01-01T17:53:52+09:00",
   "source_mode": "public-page",
   "notice": "외부 공개 페이지 참고 정보입니다. 정답과 진행 여부는 원본 앱에서 확인하세요.",
   "quizzes": [
+    {
+      "id": "salbopick-a91900c0877a1159",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "매일 먹는 밥상처럼, 효소도 매일 챙겨야 하죠! 쌀·보리 등 곡물을 자연 발효해 만든 '바른 ○○○○'! 식후 1포…",
+      "answer": "곡물효소",
+      "date": "2027-01-01",
+      "time": "17:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2027-01-01",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-45c114afbfbe59a9",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "[멕시카나 자사앱 특별 EVENT! ] ESG착한경영대상 종합대상 수상 기념! 1월 1일부터 31일까지 멕시카나 자…",
+      "answer": "멕시카나",
+      "date": "2027-01-01",
+      "time": "16:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2027-01-01",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
     {
       "id": "qb-c10b997d609d1cb1",
       "app": "kakaobank",
@@ -222,6 +248,32 @@
       "time": "01:00",
       "source": "살보픽 투데이",
       "source_url": "https://salbopick.com/today/quiz/date/2027-01-01",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-2fe0e864db7cea46",
+      "app": "cashwalk",
+      "app_name": "캐시워크",
+      "question_hint": "단 3시간 동안 진행되는 \"캐시딜\" 타임특가에서 잘풀리는집 퀼팅 화장지 30m 24롤 3팩 (총 72롤)이 역대급 …",
+      "answer": "26900",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-31",
+      "source_status": "마감 표시",
+      "confidence_label": "외부 게시 정보 · 미검증"
+    },
+    {
+      "id": "salbopick-5e191d0f0076e817",
+      "app": "cashdoc",
+      "app_name": "캐시닥",
+      "question_hint": "동국제약 뷰티톡딜 구매금액별 사은품 증정 라이브 이벤트 라이브 중 전 구매고객 글로우겔마스크 1매 증정 라이브 중 …",
+      "answer": "콜라겐",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "source": "살보픽 투데이",
+      "source_url": "https://salbopick.com/today/quiz/date/2026-12-31",
       "source_status": "마감 표시",
       "confidence_label": "외부 게시 정보 · 미검증"
     },
